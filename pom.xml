@@ -68,6 +68,8 @@
 				<artifactId>spring-boot-maven-plugin</artifactId>
 			</plugin>
 		</plugins>
+		// This is a comment.
+		
 	</build>
 
 </project>
